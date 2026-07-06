@@ -1,0 +1,480 @@
+{
+  "iter1": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "per_seed": {
+      "42": {
+        "standard": {
+          "norm": 51.70413532656534,
+          "threshold": 0.989863932132721
+        },
+        "reward_low_FP": {
+          "norm": 51.561893947255605,
+          "threshold": 0.989863932132721
+        },
+        "reward_low_FN": {
+          "norm": 67.80275688433063,
+          "threshold": 0.989863932132721
+        }
+      },
+      "43": {
+        "standard": {
+          "norm": 51.60839269692925,
+          "threshold": 0.9885052442550659
+        },
+        "reward_low_FP": {
+          "norm": 51.395766154061356,
+          "threshold": 0.9820410013198853
+        },
+        "reward_low_FN": {
+          "norm": 67.73892846457315,
+          "threshold": 0.9885052442550659
+        }
+      },
+      "44": {
+        "standard": {
+          "norm": 51.75063355961654,
+          "threshold": 0.9915189743041992
+        },
+        "reward_low_FP": {
+          "norm": 51.655805973410054,
+          "threshold": 0.9915189743041992
+        },
+        "reward_low_FN": {
+          "norm": 67.83375570636481,
+          "threshold": 0.9915189743041992
+        }
+      },
+      "45": {
+        "standard": {
+          "norm": 51.60839269692925,
+          "threshold": 0.9904395341873169
+        },
+        "reward_low_FP": {
+          "norm": 51.371324248035464,
+          "threshold": 0.9904395341873169
+        },
+        "reward_low_FN": {
+          "norm": 67.73892846457315,
+          "threshold": 0.9904395341873169
+        }
+      },
+      "46": {
+        "standard": {
+          "norm": 51.56189498873985,
+          "threshold": 0.9862992763519287
+        },
+        "reward_low_FP": {
+          "norm": 51.27741327160462,
+          "threshold": 0.9862992763519287
+        },
+        "reward_low_FN": {
+          "norm": 67.70792999244684,
+          "threshold": 0.9862992763519287
+        }
+      }
+    },
+    "aggregate": {
+      "standard": {
+        "median": 51.60839269692925,
+        "iqr": 0.09574262963609215,
+        "min": 51.56189498873985,
+        "max": 51.75063355961654,
+        "n": 5
+      },
+      "reward_low_FP": {
+        "median": 51.395766154061356,
+        "iqr": 0.19056969922014133,
+        "min": 51.27741327160462,
+        "max": 51.655805973410054,
+        "n": 5
+      },
+      "reward_low_FN": {
+        "median": 67.73892846457315,
+        "iqr": 0.06382841975748477,
+        "min": 67.70792999244684,
+        "max": 67.83375570636481,
+        "n": 5
+      }
+    },
+    "per_category": {
+      "artificialNoAnomaly": {
+        "standard": 0.0,
+        "n_files": 5
+      },
+      "artificialWithAnomaly": {
+        "standard": 57.95656788287217,
+        "n_files": 6
+      },
+      "realAWSCloudwatch": {
+        "standard": 52.923072935839826,
+        "n_files": 17
+      },
+      "realAdExchange": {
+        "standard": 59.51556656497846,
+        "n_files": 6
+      },
+      "realKnownCause": {
+        "standard": 56.64218626299936,
+        "n_files": 7
+      },
+      "realTraffic": {
+        "standard": 56.4095148980525,
+        "n_files": 7
+      },
+      "realTweets": {
+        "standard": 55.99029387513442,
+        "n_files": 10
+      }
+    },
+    "focused_6_category_aggregate": {
+      "median_standard": 51.82915247885963,
+      "median_reward_low_FP": 51.58734190069629,
+      "median_reward_low_FN": 67.88610165252061,
+      "iqr_standard": 0.10888377488019785,
+      "per_seed": {
+        "42": {
+          "standard": 51.93803625373983,
+          "reward_low_FP": 51.776271547858265,
+          "reward_low_FN": 67.9586908357742
+        },
+        "43": {
+          "standard": 51.82915247885963,
+          "reward_low_FP": 51.58734190069629,
+          "reward_low_FN": 67.88610165252061
+        },
+        "44": {
+          "standard": 51.99091659720979,
+          "reward_low_FP": 51.88307345995542,
+          "reward_low_FN": 67.99394439808756
+        },
+        "45": {
+          "standard": 51.82915247885963,
+          "reward_low_FP": 51.55954522325509,
+          "reward_low_FN": 67.88610165252061
+        },
+        "46": {
+          "standard": 51.77627273229133,
+          "reward_low_FP": 51.45274450496126,
+          "reward_low_FN": 67.8508484881417
+        }
+      },
+      "files_included": 52,
+      "windows_included": 102,
+      "categories_included": [
+        "artificialNoAnomaly",
+        "artificialWithAnomaly",
+        "realAWSCloudwatch",
+        "realKnownCause",
+        "realTraffic",
+        "realTweets"
+      ],
+      "excluded_category": "realAdExchange",
+      "excluded_files": 6,
+      "excluded_windows": 14
+    }
+  },
+  "iter2": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "per_seed": {
+      "42": {
+        "standard": {
+          "norm": 51.15495344455919,
+          "threshold": 0.9742356538772583
+        },
+        "reward_low_FP": {
+          "norm": 51.15495344455919,
+          "threshold": 0.9742356538772583
+        },
+        "reward_low_FN": {
+          "norm": 67.43663562965934,
+          "threshold": 0.9742356538772583
+        }
+      },
+      "43": {
+        "standard": {
+          "norm": 51.163323111038814,
+          "threshold": 0.9744105339050293
+        },
+        "reward_low_FP": {
+          "norm": 51.163323111038814,
+          "threshold": 0.9744105339050293
+        },
+        "reward_low_FN": {
+          "norm": 67.44221540731242,
+          "threshold": 0.9744105339050293
+        }
+      },
+      "44": {
+        "standard": {
+          "norm": 51.114063175673955,
+          "threshold": 0.9754388332366943
+        },
+        "reward_low_FP": {
+          "norm": 51.08955738996705,
+          "threshold": 0.9780872464179993
+        },
+        "reward_low_FN": {
+          "norm": 67.40937545040248,
+          "threshold": 0.9754388332366943
+        }
+      },
+      "45": {
+        "standard": {
+          "norm": 51.15495344455919,
+          "threshold": 0.9759032130241394
+        },
+        "reward_low_FP": {
+          "norm": 51.15495344455919,
+          "threshold": 0.9759032130241394
+        },
+        "reward_low_FN": {
+          "norm": 67.43663562965934,
+          "threshold": 0.9759032130241394
+        }
+      },
+      "46": {
+        "standard": {
+          "norm": 51.16147644158491,
+          "threshold": 0.9828796982765198
+        },
+        "reward_low_FP": {
+          "norm": 51.16147644158491,
+          "threshold": 0.9828796982765198
+        },
+        "reward_low_FN": {
+          "norm": 67.44098429434315,
+          "threshold": 0.9828796982765198
+        }
+      }
+    },
+    "aggregate": {
+      "standard": {
+        "median": 51.15495344455919,
+        "iqr": 0.006522997025719235,
+        "min": 51.114063175673955,
+        "max": 51.163323111038814,
+        "n": 5
+      },
+      "reward_low_FP": {
+        "median": 51.15495344455919,
+        "iqr": 0.006522997025719235,
+        "min": 51.08955738996705,
+        "max": 51.163323111038814,
+        "n": 5
+      },
+      "reward_low_FN": {
+        "median": 67.43663562965934,
+        "iqr": 0.00434866468381756,
+        "min": 67.40937545040248,
+        "max": 67.44221540731242,
+        "n": 5
+      }
+    },
+    "per_category": {
+      "artificialNoAnomaly": {
+        "standard": 0.0,
+        "n_files": 5
+      },
+      "artificialWithAnomaly": {
+        "standard": 55.279223052432044,
+        "n_files": 6
+      },
+      "realAWSCloudwatch": {
+        "standard": 52.84789026728111,
+        "n_files": 17
+      },
+      "realAdExchange": {
+        "standard": 59.56961425461844,
+        "n_files": 6
+      },
+      "realKnownCause": {
+        "standard": 54.116477317265456,
+        "n_files": 7
+      },
+      "realTraffic": {
+        "standard": 56.72749732462296,
+        "n_files": 7
+      },
+      "realTweets": {
+        "standard": 51.6852877414984,
+        "n_files": 10
+      }
+    },
+    "focused_6_category_aggregate": {
+      "median_standard": 50.91686670406476,
+      "median_reward_low_FP": 50.84532374895632,
+      "median_reward_low_FN": 67.27791113598971,
+      "iqr_standard": 0.05392156862718167,
+      "per_seed": {
+        "42": {
+          "standard": 50.92338198576102,
+          "reward_low_FP": 50.84532374895632,
+          "reward_low_FN": 67.28225465712055
+        },
+        "43": {
+          "standard": 50.91686670406476,
+          "reward_low_FP": 50.84272114468287,
+          "reward_low_FN": 67.27791113598971
+        },
+        "44": {
+          "standard": 50.86946041713384,
+          "reward_low_FP": 50.84272114468287,
+          "reward_low_FN": 67.24630694470237
+        },
+        "45": {
+          "standard": 50.92338198576102,
+          "reward_low_FP": 50.84532374895632,
+          "reward_low_FN": 67.28225465712055
+        },
+        "46": {
+          "standard": 50.86946041713384,
+          "reward_low_FP": 50.84532374895632,
+          "reward_low_FN": 67.24630694470237
+        }
+      },
+      "files_included": 52,
+      "windows_included": 102,
+      "categories_included": [
+        "artificialNoAnomaly",
+        "artificialWithAnomaly",
+        "realAWSCloudwatch",
+        "realKnownCause",
+        "realTraffic",
+        "realTweets"
+      ],
+      "excluded_category": "realAdExchange",
+      "excluded_files": 6,
+      "excluded_windows": 14
+    }
+  },
+  "baseline_v1": {
+    "standard": 51.1,
+    "reward_low_FP": 51.0,
+    "reward_low_FN": 67.4
+  },
+  "iter1_per_cat_thresholds": {
+    "method": "per-category threshold val-tuned, FA-strict (no FA growth per category) \u2014 see next_steps_v3.md",
+    "seed_42": {
+      "per_category_thresholds": {
+        "artificialNoAnomaly": 0.9999,
+        "artificialWithAnomaly": 0.99,
+        "realAWSCloudwatch": 0.993,
+        "realAdExchange": 0.989863932132721,
+        "realKnownCause": 0.99,
+        "realTraffic": 0.991,
+        "realTweets": 0.991
+      },
+      "aggregate_7_category": {
+        "standard": {
+          "norm": 51.70413532656534,
+          "threshold": 0.989863932132721
+        },
+        "reward_low_FP": {
+          "norm": 51.561893947255605,
+          "threshold": 0.989863932132721
+        },
+        "reward_low_FN": {
+          "norm": 67.80275688433063,
+          "threshold": 0.989863932132721
+        }
+      },
+      "focused_6_category_aggregate": {
+        "standard": 51.93803625373983,
+        "reward_low_FP": 51.776271547858265,
+        "reward_low_FN": 67.9586908357742,
+        "files_included": 52,
+        "windows_included": 102,
+        "categories_included": [
+          "artificialNoAnomaly",
+          "artificialWithAnomaly",
+          "realAWSCloudwatch",
+          "realKnownCause",
+          "realTraffic",
+          "realTweets"
+        ],
+        "excluded_category": "realAdExchange",
+        "excluded_files": 6,
+        "excluded_windows": 14
+      },
+      "per_category": {
+        "artificialNoAnomaly": {
+          "standard": 0.0,
+          "n_files": 5
+        },
+        "artificialWithAnomaly": {
+          "standard": 57.95656788287217,
+          "n_files": 6
+        },
+        "realAWSCloudwatch": {
+          "standard": 52.923072935839826,
+          "n_files": 17
+        },
+        "realKnownCause": {
+          "standard": 56.64218626299936,
+          "n_files": 7
+        },
+        "realTraffic": {
+          "standard": 56.4095148980525,
+          "n_files": 7
+        },
+        "realTweets": {
+          "standard": 55.99029387513442,
+          "n_files": 10
+        }
+      },
+      "test_results": {
+        "windows_hit": 17,
+        "false_alarms": 54,
+        "per_category": {
+          "artificialNoAnomaly": {
+            "hit": 0,
+            "fa": 0,
+            "total_windows": 0
+          },
+          "artificialWithAnomaly": {
+            "hit": 0,
+            "fa": 8,
+            "total_windows": 0
+          },
+          "realAWSCloudwatch": {
+            "hit": 4,
+            "fa": 8,
+            "total_windows": 6
+          },
+          "realAdExchange": {
+            "hit": 0,
+            "fa": 2,
+            "total_windows": 3
+          },
+          "realKnownCause": {
+            "hit": 6,
+            "fa": 12,
+            "total_windows": 8
+          },
+          "realTraffic": {
+            "hit": 6,
+            "fa": 8,
+            "total_windows": 7
+          },
+          "realTweets": {
+            "hit": 1,
+            "fa": 16,
+            "total_windows": 3
+          }
+        }
+      }
+    }
+  }
+}

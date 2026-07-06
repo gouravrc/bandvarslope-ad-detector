@@ -1,0 +1,112 @@
+Found 58 labeled files in NAB corpus
+
+Seeds: [42, 43, 44, 45, 46]
+
+============================================================
+Seed 42
+============================================================
+     5/58   artificialNoAnomaly/art_noisy.csv
+    10/58   artificialWithAnomaly/art_increase_spike_density.csv
+    15/58   realAWSCloudwatch/ec2_cpu_utilization_77c1ca.csv
+    20/58   realAWSCloudwatch/ec2_disk_write_bytes_1ef3de.csv
+    25/58   realAWSCloudwatch/grok_asg_anomaly.csv
+    30/58   realAdExchange/exchange-2_cpm_results.csv
+    35/58   realKnownCause/ambient_temperature_system_failure.csv
+    40/58   realKnownCause/rogue_agent_key_hold.csv
+    45/58   realTraffic/occupancy_t4013.csv
+    50/58   realTweets/Twitter_volume_AMZN.csv
+    55/58   realTweets/Twitter_volume_IBM.csv
+    58/58   realTweets/Twitter_volume_UPS.csv
+   Cached -> /Users/gouravrx/Desktop/repo/detector/benchmark/files/nab_per_file_cache_seed42.json
+   standard         NORM= 51.70  @thr=0.990
+   reward_low_FP    NORM= 51.56  @thr=0.990
+   reward_low_FN    NORM= 67.80  @thr=0.990
+
+============================================================
+Seed 43
+============================================================
+     5/58   artificialNoAnomaly/art_noisy.csv
+    10/58   artificialWithAnomaly/art_increase_spike_density.csv
+    15/58   realAWSCloudwatch/ec2_cpu_utilization_77c1ca.csv
+    20/58   realAWSCloudwatch/ec2_disk_write_bytes_1ef3de.csv
+    25/58   realAWSCloudwatch/grok_asg_anomaly.csv
+    30/58   realAdExchange/exchange-2_cpm_results.csv
+    35/58   realKnownCause/ambient_temperature_system_failure.csv
+    40/58   realKnownCause/rogue_agent_key_hold.csv
+    45/58   realTraffic/occupancy_t4013.csv
+    50/58   realTweets/Twitter_volume_AMZN.csv
+    55/58   realTweets/Twitter_volume_IBM.csv
+    58/58   realTweets/Twitter_volume_UPS.csv
+   Cached -> /Users/gouravrx/Desktop/repo/detector/benchmark/files/nab_per_file_cache_seed43.json
+   standard         NORM= 51.61  @thr=0.989
+   reward_low_FP    NORM= 51.40  @thr=0.982
+   reward_low_FN    NORM= 67.74  @thr=0.989
+
+============================================================
+Seed 44
+============================================================
+     5/58   artificialNoAnomaly/art_noisy.csv
+    10/58   artificialWithAnomaly/art_increase_spike_density.csv
+    15/58   realAWSCloudwatch/ec2_cpu_utilization_77c1ca.csv
+    20/58   realAWSCloudwatch/ec2_disk_write_bytes_1ef3de.csv
+    25/58   realAWSCloudwatch/grok_asg_anomaly.csv
+    30/58   realAdExchange/exchange-2_cpm_results.csv
+    35/58   realKnownCause/ambient_temperature_system_failure.csv
+    40/58   realKnownCause/rogue_agent_key_hold.csv
+    45/58   realTraffic/occupancy_t4013.csv
+    50/58   realTweets/Twitter_volume_AMZN.csv
+    55/58   realTweets/Twitter_volume_IBM.csv
+    58/58   realTweets/Twitter_volume_UPS.csv
+   Cached -> /Users/gouravrx/Desktop/repo/detector/benchmark/files/nab_per_file_cache_seed44.json
+   standard         NORM= 51.75  @thr=0.992
+   reward_low_FP    NORM= 51.66  @thr=0.992
+   reward_low_FN    NORM= 67.83  @thr=0.992
+
+============================================================
+Seed 45
+============================================================
+     5/58   artificialNoAnomaly/art_noisy.csv
+    10/58   artificialWithAnomaly/art_increase_spike_density.csv
+    15/58   realAWSCloudwatch/ec2_cpu_utilization_77c1ca.csv
+    20/58   realAWSCloudwatch/ec2_disk_write_bytes_1ef3de.csv
+    25/58   realAWSCloudwatch/grok_asg_anomaly.csv
+    30/58   realAdExchange/exchange-2_cpm_results.csv
+    35/58   realKnownCause/ambient_temperature_system_failure.csv
+    40/58   realKnownCause/rogue_agent_key_hold.csv
+    45/58   realTraffic/occupancy_t4013.csv
+    50/58   realTweets/Twitter_volume_AMZN.csv
+    55/58   realTweets/Twitter_volume_IBM.csv
+    58/58   realTweets/Twitter_volume_UPS.csv
+   Cached -> /Users/gouravrx/Desktop/repo/detector/benchmark/files/nab_per_file_cache_seed45.json
+   standard         NORM= 51.61  @thr=0.990
+   reward_low_FP    NORM= 51.37  @thr=0.990
+   reward_low_FN    NORM= 67.74  @thr=0.990
+
+============================================================
+Seed 46
+============================================================
+     5/58   artificialNoAnomaly/art_noisy.csv
+    10/58   artificialWithAnomaly/art_increase_spike_density.csv
+    15/58   realAWSCloudwatch/ec2_cpu_utilization_77c1ca.csv
+    20/58   realAWSCloudwatch/ec2_disk_write_bytes_1ef3de.csv
+    25/58   realAWSCloudwatch/grok_asg_anomaly.csv
+    30/58   realAdExchange/exchange-2_cpm_results.csv
+    35/58   realKnownCause/ambient_temperature_system_failure.csv
+    40/58   realKnownCause/rogue_agent_key_hold.csv
+    45/58   realTraffic/occupancy_t4013.csv
+    50/58   realTweets/Twitter_volume_AMZN.csv
+    55/58   realTweets/Twitter_volume_IBM.csv
+    58/58   realTweets/Twitter_volume_UPS.csv
+   Cached -> /Users/gouravrx/Desktop/repo/detector/benchmark/files/nab_per_file_cache_seed46.json
+   standard         NORM= 51.56  @thr=0.986
+   reward_low_FP    NORM= 51.28  @thr=0.986
+   reward_low_FN    NORM= 67.71  @thr=0.986
+
+Saved -> /Users/gouravrx/Desktop/repo/detector/benchmark/files/nab_lstm_changepoint_scores.json
+
+========== FINAL NAB-COMPARABLE SCORES (5-seed median) ==========
+ standard            : median=  51.6  IQR=0.10
+ reward_low_FP       : median=  51.4  IQR=0.19  (gap vs prev: -0.2)
+ reward_low_FN       : median=  67.7  IQR=0.06  (gap vs prev: +16.3)
+
+ Standard - Reward_Low_FP gap: 0.21
