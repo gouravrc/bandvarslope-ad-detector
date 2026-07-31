@@ -1,0 +1,437 @@
+{
+  "corpus_summary": {
+    "total_alerts": 68,
+    "by_type": {
+      "LEVEL_SHIFT": 21,
+      "RAMP": 10,
+      "COMPOSITE": 8,
+      "VOLATILITY_BURST": 7,
+      "PATTERN_SHIFT": 6,
+      "DROP": 4,
+      "LEVEL_SHIFT_DOWN": 4,
+      "LEVEL_SHIFT_UP": 3,
+      "PATTERN_SHIFT_UP": 2,
+      "SPIKE": 2,
+      "RAMP_DOWN": 1
+    },
+    "by_severity": {
+      "critical": 32,
+      "high": 5,
+      "medium": 5,
+      "low": 26
+    },
+    "top_channels": {
+      "band": 42,
+      "slope": 19,
+      "var": 7
+    },
+    "files": 17,
+    "total_windows_detected": 25,
+    "total_windows": 30,
+    "total_false_alarms": 0
+  },
+  "per_file": [
+    {
+      "total_alerts": 6,
+      "by_type": {
+        "LEVEL_SHIFT": 3,
+        "RAMP": 2,
+        "PATTERN_SHIFT": 1
+      },
+      "by_severity": {
+        "critical": 1,
+        "high": 0,
+        "medium": 3,
+        "low": 2
+      },
+      "top_channels": {
+        "band": 3,
+        "slope": 3
+      },
+      "file": "realAWSCloudwatch/ec2_cpu_utilization_24ae8d.csv",
+      "detected_windows": 2,
+      "total_windows": 2,
+      "false_alarms": 0,
+      "core": "KDE",
+      "seasonal": false,
+      "period_steps": null,
+      "strength": 0.2617
+    },
+    {
+      "total_alerts": 1,
+      "by_type": {
+        "VOLATILITY_BURST": 1
+      },
+      "by_severity": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "top_channels": {
+        "var": 1
+      },
+      "file": "realAWSCloudwatch/ec2_cpu_utilization_53ea38.csv",
+      "detected_windows": 1,
+      "total_windows": 2,
+      "false_alarms": 0,
+      "core": "robust_MAD",
+      "seasonal": true,
+      "period_steps": 6,
+      "strength": 0.6109
+    },
+    {
+      "total_alerts": 8,
+      "by_type": {
+        "LEVEL_SHIFT": 4,
+        "PATTERN_SHIFT": 2,
+        "VOLATILITY_BURST": 1,
+        "COMPOSITE": 1
+      },
+      "by_severity": {
+        "critical": 2,
+        "high": 2,
+        "medium": 1,
+        "low": 3
+      },
+      "top_channels": {
+        "band": 5,
+        "slope": 2,
+        "var": 1
+      },
+      "file": "realAWSCloudwatch/ec2_cpu_utilization_5f5533.csv",
+      "detected_windows": 2,
+      "total_windows": 2,
+      "false_alarms": 0,
+      "core": "KDE",
+      "seasonal": false,
+      "period_steps": null,
+      "strength": 0.2853
+    },
+    {
+      "total_alerts": 2,
+      "by_type": {
+        "DROP": 1,
+        "LEVEL_SHIFT": 1
+      },
+      "by_severity": {
+        "critical": 1,
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "top_channels": {
+        "band": 2
+      },
+      "file": "realAWSCloudwatch/ec2_cpu_utilization_77c1ca.csv",
+      "detected_windows": 1,
+      "total_windows": 1,
+      "false_alarms": 0,
+      "core": "KDE",
+      "seasonal": false,
+      "period_steps": null,
+      "strength": 0.1756
+    },
+    {
+      "total_alerts": 3,
+      "by_type": {
+        "VOLATILITY_BURST": 1,
+        "LEVEL_SHIFT": 1,
+        "PATTERN_SHIFT": 1
+      },
+      "by_severity": {
+        "critical": 1,
+        "high": 0,
+        "medium": 0,
+        "low": 2
+      },
+      "top_channels": {
+        "var": 1,
+        "band": 1,
+        "slope": 1
+      },
+      "file": "realAWSCloudwatch/ec2_cpu_utilization_825cc2.csv",
+      "detected_windows": 1,
+      "total_windows": 1,
+      "false_alarms": 0,
+      "core": "robust_MAD",
+      "seasonal": false,
+      "period_steps": null,
+      "strength": 0.0
+    },
+    {
+      "total_alerts": 4,
+      "by_type": {
+        "LEVEL_SHIFT": 2,
+        "LEVEL_SHIFT_UP": 1,
+        "DROP": 1
+      },
+      "by_severity": {
+        "critical": 3,
+        "high": 1,
+        "medium": 0,
+        "low": 0
+      },
+      "top_channels": {
+        "band": 4
+      },
+      "file": "realAWSCloudwatch/ec2_cpu_utilization_ac20cd.csv",
+      "detected_windows": 1,
+      "total_windows": 1,
+      "false_alarms": 0,
+      "core": "KDE",
+      "seasonal": false,
+      "period_steps": null,
+      "strength": 0.1072
+    },
+    {
+      "total_alerts": 0,
+      "file": "realAWSCloudwatch/ec2_cpu_utilization_c6585a.csv",
+      "detected_windows": 0,
+      "total_windows": 0,
+      "false_alarms": 0,
+      "core": "robust_MAD",
+      "seasonal": false,
+      "period_steps": null,
+      "strength": 0.1229
+    },
+    {
+      "total_alerts": 9,
+      "by_type": {
+        "LEVEL_SHIFT": 3,
+        "RAMP": 2,
+        "PATTERN_SHIFT": 1,
+        "LEVEL_SHIFT_DOWN": 1,
+        "COMPOSITE": 1,
+        "RAMP_DOWN": 1
+      },
+      "by_severity": {
+        "critical": 4,
+        "high": 0,
+        "medium": 0,
+        "low": 5
+      },
+      "top_channels": {
+        "band": 5,
+        "slope": 4
+      },
+      "file": "realAWSCloudwatch/ec2_cpu_utilization_fe7f93.csv",
+      "detected_windows": 3,
+      "total_windows": 3,
+      "false_alarms": 0,
+      "core": "KDE",
+      "seasonal": false,
+      "period_steps": null,
+      "strength": 0.1162
+    },
+    {
+      "total_alerts": 0,
+      "file": "realAWSCloudwatch/ec2_disk_write_bytes_1ef3de.csv",
+      "detected_windows": 0,
+      "total_windows": 1,
+      "false_alarms": 0,
+      "core": "robust_MAD",
+      "seasonal": false,
+      "period_steps": null,
+      "strength": 0.2827
+    },
+    {
+      "total_alerts": 3,
+      "by_type": {
+        "RAMP": 1,
+        "LEVEL_SHIFT_DOWN": 1,
+        "PATTERN_SHIFT_UP": 1
+      },
+      "by_severity": {
+        "critical": 2,
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "top_channels": {
+        "slope": 2,
+        "band": 1
+      },
+      "file": "realAWSCloudwatch/ec2_disk_write_bytes_c0d644.csv",
+      "detected_windows": 2,
+      "total_windows": 3,
+      "false_alarms": 0,
+      "core": "KDE",
+      "seasonal": false,
+      "period_steps": null,
+      "strength": 0.1456
+    },
+    {
+      "total_alerts": 1,
+      "by_type": {
+        "SPIKE": 1
+      },
+      "by_severity": {
+        "critical": 1,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "top_channels": {
+        "band": 1
+      },
+      "file": "realAWSCloudwatch/ec2_network_in_257a54.csv",
+      "detected_windows": 1,
+      "total_windows": 1,
+      "false_alarms": 0,
+      "core": "KDE",
+      "seasonal": true,
+      "period_steps": 12,
+      "strength": 0.4411
+    },
+    {
+      "total_alerts": 3,
+      "by_type": {
+        "RAMP": 2,
+        "COMPOSITE": 1
+      },
+      "by_severity": {
+        "critical": 1,
+        "high": 0,
+        "medium": 0,
+        "low": 2
+      },
+      "top_channels": {
+        "slope": 2,
+        "band": 1
+      },
+      "file": "realAWSCloudwatch/ec2_network_in_5abac7.csv",
+      "detected_windows": 2,
+      "total_windows": 2,
+      "false_alarms": 0,
+      "core": "KDE",
+      "seasonal": false,
+      "period_steps": null,
+      "strength": 0.1752
+    },
+    {
+      "total_alerts": 5,
+      "by_type": {
+        "DROP": 2,
+        "SPIKE": 1,
+        "LEVEL_SHIFT_DOWN": 1,
+        "LEVEL_SHIFT_UP": 1
+      },
+      "by_severity": {
+        "critical": 5,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "top_channels": {
+        "band": 5
+      },
+      "file": "realAWSCloudwatch/elb_request_count_8c0756.csv",
+      "detected_windows": 2,
+      "total_windows": 2,
+      "false_alarms": 0,
+      "core": "KDE",
+      "seasonal": false,
+      "period_steps": null,
+      "strength": 0.0
+    },
+    {
+      "total_alerts": 9,
+      "by_type": {
+        "COMPOSITE": 3,
+        "RAMP": 2,
+        "VOLATILITY_BURST": 1,
+        "LEVEL_SHIFT": 1,
+        "PATTERN_SHIFT_UP": 1,
+        "LEVEL_SHIFT_UP": 1
+      },
+      "by_severity": {
+        "critical": 4,
+        "high": 1,
+        "medium": 0,
+        "low": 4
+      },
+      "top_channels": {
+        "band": 5,
+        "slope": 3,
+        "var": 1
+      },
+      "file": "realAWSCloudwatch/grok_asg_anomaly.csv",
+      "detected_windows": 3,
+      "total_windows": 3,
+      "false_alarms": 0,
+      "core": "KDE",
+      "seasonal": false,
+      "period_steps": null,
+      "strength": 0.1201
+    },
+    {
+      "total_alerts": 0,
+      "file": "realAWSCloudwatch/iio_us-east-1_i-a2eb1cd9_NetworkIn.csv",
+      "detected_windows": 0,
+      "total_windows": 2,
+      "false_alarms": 0,
+      "core": "robust_MAD",
+      "seasonal": true,
+      "period_steps": 34,
+      "strength": 0.426
+    },
+    {
+      "total_alerts": 7,
+      "by_type": {
+        "LEVEL_SHIFT": 3,
+        "PATTERN_SHIFT": 1,
+        "COMPOSITE": 1,
+        "LEVEL_SHIFT_DOWN": 1,
+        "VOLATILITY_BURST": 1
+      },
+      "by_severity": {
+        "critical": 5,
+        "high": 0,
+        "medium": 0,
+        "low": 2
+      },
+      "top_channels": {
+        "band": 5,
+        "slope": 1,
+        "var": 1
+      },
+      "file": "realAWSCloudwatch/rds_cpu_utilization_cc0c53.csv",
+      "detected_windows": 2,
+      "total_windows": 2,
+      "false_alarms": 0,
+      "core": "KDE",
+      "seasonal": false,
+      "period_steps": null,
+      "strength": 0.2418
+    },
+    {
+      "total_alerts": 7,
+      "by_type": {
+        "LEVEL_SHIFT": 3,
+        "VOLATILITY_BURST": 2,
+        "COMPOSITE": 1,
+        "RAMP": 1
+      },
+      "by_severity": {
+        "critical": 2,
+        "high": 1,
+        "medium": 1,
+        "low": 3
+      },
+      "top_channels": {
+        "band": 4,
+        "var": 2,
+        "slope": 1
+      },
+      "file": "realAWSCloudwatch/rds_cpu_utilization_e47b3b.csv",
+      "detected_windows": 2,
+      "total_windows": 2,
+      "false_alarms": 0,
+      "core": "KDE",
+      "seasonal": false,
+      "period_steps": null,
+      "strength": 0.2761
+    }
+  ]
+}

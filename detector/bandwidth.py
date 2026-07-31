@@ -65,7 +65,7 @@ class BandwidthEngine:
             core_b_out = self._core_b_rolling(transformed, self.w_local, normal_mask, global_floor_t)
 
         self.config["context"] = context
-        self._self_select(core_a_out, core_b_out, values)
+        self._self_select(core_a_out, core_b_out)
         return self
 
     def compute_excursion(self, signal, normal_mask):

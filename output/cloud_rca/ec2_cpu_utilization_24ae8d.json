@@ -1,0 +1,304 @@
+{
+  "file": "realAWSCloudwatch/ec2_cpu_utilization_24ae8d.csv",
+  "core": "KDE",
+  "seasonal": false,
+  "period_steps": null,
+  "strength": 0.2617,
+  "detected_windows": "2/2",
+  "false_alarms": 0,
+  "total_alerts": 6,
+  "alerts": [
+    {
+      "timestamp": "2014-02-26 14:25:00",
+      "index": 3455,
+      "raw_value": 0.2019999999999999,
+      "type": "LEVEL_SHIFT",
+      "severity_ratio": 7.1821,
+      "has_uncalibrated_channels": false,
+      "direction": "flat",
+      "pct_change": 0.1,
+      "duration_rows": 1,
+      "context_before": [
+        0.132,
+        0.066,
+        0.132,
+        0.132,
+        0.066,
+        0.134,
+        0.134,
+        0.132,
+        0.134,
+        0.066,
+        0.134,
+        0.132,
+        0.2019999999999999,
+        0.134,
+        0.132,
+        0.066,
+        0.2019999999999999,
+        0.066,
+        0.2
+      ],
+      "contributing_channels": [
+        {
+          "channel": "band",
+          "score": 8.1821,
+          "norm_max": 1.0,
+          "threshold": 1.001,
+          "margin": 7.1821,
+          "margin_ratio": 7.182132848424038,
+          "calibrated": true
+        }
+      ],
+      "active_channels": [
+        "band"
+      ],
+      "explanation": "[LEVEL_SHIFT] | Value flat from 0.1 to 0.2 | band +7.18x above normal max"
+    },
+    {
+      "timestamp": "2014-02-27 04:40:00",
+      "index": 3626,
+      "raw_value": 0.134,
+      "type": "RAMP",
+      "severity_ratio": 0.0616,
+      "has_uncalibrated_channels": false,
+      "direction": "flat",
+      "pct_change": 3.4,
+      "duration_rows": 1,
+      "context_before": [
+        1.5319999999999998,
+        0.132,
+        0.066,
+        0.136,
+        0.134,
+        0.134,
+        0.068,
+        0.134,
+        0.132,
+        0.068,
+        0.134,
+        0.066,
+        0.134,
+        0.132,
+        0.134,
+        0.134,
+        0.066,
+        0.134,
+        0.136
+      ],
+      "contributing_channels": [
+        {
+          "channel": "slope",
+          "score": 1.0,
+          "norm_max": 0.942,
+          "threshold": 0.9429,
+          "margin": 0.058,
+          "margin_ratio": 0.06156745829014792,
+          "calibrated": true
+        }
+      ],
+      "active_channels": [
+        "slope"
+      ],
+      "explanation": "[RAMP] | Value flat from 0.1 to 0.1 | slope +0.06x above normal max"
+    },
+    {
+      "timestamp": "2014-02-27 09:35:00",
+      "index": 3685,
+      "raw_value": 0.2,
+      "type": "LEVEL_SHIFT",
+      "severity_ratio": 0.0178,
+      "has_uncalibrated_channels": false,
+      "direction": "flat",
+      "pct_change": 0.1,
+      "duration_rows": 1,
+      "context_before": [
+        0.134,
+        0.066,
+        0.132,
+        0.066,
+        0.2019999999999999,
+        0.134,
+        0.068,
+        0.134,
+        0.132,
+        0.132,
+        0.134,
+        0.134,
+        0.2,
+        0.134,
+        0.136,
+        0.134,
+        0.134,
+        0.136,
+        0.134
+      ],
+      "contributing_channels": [
+        {
+          "channel": "band",
+          "score": 1.0178,
+          "norm_max": 1.0,
+          "threshold": 1.001,
+          "margin": 0.0178,
+          "margin_ratio": 0.01778585741228822,
+          "calibrated": true
+        }
+      ],
+      "active_channels": [
+        "band"
+      ],
+      "explanation": "[LEVEL_SHIFT] | Value flat from 0.1 to 0.2 | band +0.02x above normal max"
+    },
+    {
+      "timestamp": "2014-02-27 10:10:00",
+      "index": 3692,
+      "raw_value": 0.134,
+      "type": "PATTERN_SHIFT",
+      "severity_ratio": 0.0616,
+      "has_uncalibrated_channels": false,
+      "direction": "flat",
+      "pct_change": -0.2,
+      "duration_rows": 8,
+      "context_before": [
+        0.134,
+        0.132,
+        0.132,
+        0.134,
+        0.134,
+        0.2,
+        0.134,
+        0.136,
+        0.134,
+        0.134,
+        0.136,
+        0.134,
+        0.134,
+        0.066,
+        0.134,
+        0.132,
+        0.066,
+        0.134,
+        0.066
+      ],
+      "contributing_channels": [
+        {
+          "channel": "slope",
+          "score": 1.0,
+          "norm_max": 0.942,
+          "threshold": 0.9429,
+          "margin": 0.058,
+          "margin_ratio": 0.06156745829014792,
+          "calibrated": true
+        },
+        {
+          "channel": "var",
+          "score": 1.0,
+          "norm_max": 1.0,
+          "threshold": 1.001,
+          "margin": 0.0,
+          "margin_ratio": 1.2478599347494548e-05,
+          "calibrated": true
+        }
+      ],
+      "active_channels": [
+        "slope",
+        "var"
+      ],
+      "explanation": "[PATTERN_SHIFT] | Value flat from 0.1 to 0.1 | slope +0.06x above normal max | var +0.00x above normal max"
+    },
+    {
+      "timestamp": "2014-02-27 23:50:00",
+      "index": 3856,
+      "raw_value": 0.134,
+      "type": "RAMP",
+      "severity_ratio": 0.0616,
+      "has_uncalibrated_channels": false,
+      "direction": "flat",
+      "pct_change": 0.1,
+      "duration_rows": 1,
+      "context_before": [
+        0.136,
+        0.134,
+        0.134,
+        0.134,
+        0.068,
+        0.134,
+        0.134,
+        0.132,
+        0.068,
+        0.134,
+        0.134,
+        0.066,
+        0.134,
+        0.138,
+        0.134,
+        0.134,
+        0.066,
+        0.132,
+        0.134
+      ],
+      "contributing_channels": [
+        {
+          "channel": "slope",
+          "score": 1.0,
+          "norm_max": 0.942,
+          "threshold": 0.9429,
+          "margin": 0.058,
+          "margin_ratio": 0.06156744352093504,
+          "calibrated": true
+        }
+      ],
+      "active_channels": [
+        "slope"
+      ],
+      "explanation": "[RAMP] | Value flat from 0.1 to 0.1 | slope +0.06x above normal max"
+    },
+    {
+      "timestamp": "2014-02-28 00:10:00",
+      "index": 3860,
+      "raw_value": 0.066,
+      "type": "LEVEL_SHIFT",
+      "severity_ratio": 0.0123,
+      "has_uncalibrated_channels": false,
+      "direction": "flat",
+      "pct_change": -0.2,
+      "duration_rows": 1,
+      "context_before": [
+        0.068,
+        0.134,
+        0.134,
+        0.132,
+        0.068,
+        0.134,
+        0.134,
+        0.066,
+        0.134,
+        0.138,
+        0.134,
+        0.134,
+        0.066,
+        0.132,
+        0.134,
+        0.134,
+        0.066,
+        0.134,
+        0.132
+      ],
+      "contributing_channels": [
+        {
+          "channel": "band",
+          "score": 1.0123,
+          "norm_max": 1.0,
+          "threshold": 1.001,
+          "margin": 0.0123,
+          "margin_ratio": 0.012282843624095596,
+          "calibrated": true
+        }
+      ],
+      "active_channels": [
+        "band"
+      ],
+      "explanation": "[LEVEL_SHIFT] | Value flat from 0.1 to 0.1 | band +0.01x above normal max"
+    }
+  ]
+}

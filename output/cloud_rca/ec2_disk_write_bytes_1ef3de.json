@@ -1,0 +1,11 @@
+{
+  "file": "realAWSCloudwatch/ec2_disk_write_bytes_1ef3de.csv",
+  "core": "robust_MAD",
+  "seasonal": false,
+  "period_steps": null,
+  "strength": 0.2827,
+  "detected_windows": "0/1",
+  "false_alarms": 0,
+  "total_alerts": 0,
+  "alerts": []
+}

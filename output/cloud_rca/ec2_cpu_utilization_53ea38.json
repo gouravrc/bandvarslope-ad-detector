@@ -1,0 +1,59 @@
+{
+  "file": "realAWSCloudwatch/ec2_cpu_utilization_53ea38.csv",
+  "core": "robust_MAD",
+  "seasonal": true,
+  "period_steps": 6,
+  "strength": 0.6109,
+  "detected_windows": "1/2",
+  "false_alarms": 0,
+  "total_alerts": 1,
+  "alerts": [
+    {
+      "timestamp": "2014-02-20 03:00:00",
+      "index": 1590,
+      "raw_value": 1.7,
+      "type": "VOLATILITY_BURST",
+      "severity_ratio": 0.0103,
+      "has_uncalibrated_channels": false,
+      "direction": "flat",
+      "pct_change": -0.4,
+      "duration_rows": 6,
+      "context_before": [
+        1.8,
+        1.898,
+        2.0340000000000003,
+        1.828,
+        1.8,
+        1.84,
+        1.826,
+        1.77,
+        1.966,
+        1.8,
+        1.798,
+        1.826,
+        1.7,
+        1.806,
+        2.656,
+        1.764,
+        1.734,
+        1.806,
+        1.826
+      ],
+      "contributing_channels": [
+        {
+          "channel": "var",
+          "score": 0.9991,
+          "norm_max": 0.9889,
+          "threshold": 0.9984,
+          "margin": 0.0102,
+          "margin_ratio": 0.010320141738049031,
+          "calibrated": true
+        }
+      ],
+      "active_channels": [
+        "var"
+      ],
+      "explanation": "[VOLATILITY_BURST] | Value flat from 1.8 to 1.7 | var +0.01x above normal max"
+    }
+  ]
+}

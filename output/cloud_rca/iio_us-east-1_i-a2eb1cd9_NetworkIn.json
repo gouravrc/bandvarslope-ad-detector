@@ -1,0 +1,11 @@
+{
+  "file": "realAWSCloudwatch/iio_us-east-1_i-a2eb1cd9_NetworkIn.csv",
+  "core": "robust_MAD",
+  "seasonal": true,
+  "period_steps": 34,
+  "strength": 0.426,
+  "detected_windows": "0/2",
+  "false_alarms": 0,
+  "total_alerts": 0,
+  "alerts": []
+}

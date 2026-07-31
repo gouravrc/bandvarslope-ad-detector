@@ -1,0 +1,173 @@
+{
+  "file": "realAWSCloudwatch/ec2_network_in_5abac7.csv",
+  "core": "KDE",
+  "seasonal": false,
+  "period_steps": null,
+  "strength": 0.1752,
+  "detected_windows": "2/2",
+  "false_alarms": 0,
+  "total_alerts": 3,
+  "alerts": [
+    {
+      "timestamp": "2014-03-10 10:41:00",
+      "index": 2509,
+      "raw_value": 68.4,
+      "type": "RAMP",
+      "severity_ratio": 0.0,
+      "has_uncalibrated_channels": true,
+      "direction": "flat",
+      "pct_change": 0.0,
+      "duration_rows": 2,
+      "context_before": [
+        94.8,
+        68.4,
+        68.4,
+        42.0,
+        121.2,
+        68.4,
+        42.0,
+        112.8,
+        42.0,
+        68.4,
+        68.4,
+        94.8,
+        68.4,
+        42.0,
+        121.2,
+        68.4,
+        42.0,
+        94.8,
+        68.4
+      ],
+      "contributing_channels": [
+        {
+          "channel": "slope",
+          "score": 0.7758,
+          "norm_max": 0.0,
+          "threshold": 0.0,
+          "margin": 0.7758,
+          "margin_ratio": null,
+          "calibrated": false
+        }
+      ],
+      "active_channels": [
+        "slope"
+      ],
+      "explanation": "[RAMP] | Value flat from 68.4 to 68.4 | slope fired (no normal baseline)"
+    },
+    {
+      "timestamp": "2014-03-13 05:06:00",
+      "index": 3306,
+      "raw_value": 60.0,
+      "type": "RAMP",
+      "severity_ratio": 0.0,
+      "has_uncalibrated_channels": true,
+      "direction": "flat",
+      "pct_change": 0.0,
+      "duration_rows": 1,
+      "context_before": [
+        42.0,
+        68.4,
+        94.8,
+        68.4,
+        68.4,
+        42.0,
+        112.8,
+        68.4,
+        42.0,
+        94.8,
+        68.4,
+        68.4,
+        60.0,
+        94.8,
+        68.4,
+        42.0,
+        437579.0,
+        42.0,
+        68.4
+      ],
+      "contributing_channels": [
+        {
+          "channel": "slope",
+          "score": 0.544,
+          "norm_max": 0.0,
+          "threshold": 0.0,
+          "margin": 0.544,
+          "margin_ratio": null,
+          "calibrated": false
+        }
+      ],
+      "active_channels": [
+        "slope"
+      ],
+      "explanation": "[RAMP] | Value flat from 68.4 to 60.0 | slope fired (no normal baseline)"
+    },
+    {
+      "timestamp": "2014-03-13 05:26:00",
+      "index": 3310,
+      "raw_value": 437579.0,
+      "type": "COMPOSITE",
+      "severity_ratio": 10.0,
+      "has_uncalibrated_channels": true,
+      "direction": "flat",
+      "pct_change": 0.0,
+      "duration_rows": 7,
+      "context_before": [
+        68.4,
+        42.0,
+        112.8,
+        68.4,
+        42.0,
+        94.8,
+        68.4,
+        68.4,
+        60.0,
+        94.8,
+        68.4,
+        42.0,
+        437579.0,
+        42.0,
+        68.4,
+        86.4,
+        76.8,
+        68.4,
+        42.0
+      ],
+      "contributing_channels": [
+        {
+          "channel": "band",
+          "score": 36.8279,
+          "norm_max": 1.0,
+          "threshold": 1.001,
+          "margin": 35.8279,
+          "margin_ratio": 10.0,
+          "calibrated": true
+        },
+        {
+          "channel": "var",
+          "score": 1.0,
+          "norm_max": 0.0119,
+          "threshold": 0.0119,
+          "margin": 0.9881,
+          "margin_ratio": 10.0,
+          "calibrated": true
+        },
+        {
+          "channel": "slope",
+          "score": 1.0,
+          "norm_max": 0.0,
+          "threshold": 0.0,
+          "margin": 1.0,
+          "margin_ratio": null,
+          "calibrated": false
+        }
+      ],
+      "active_channels": [
+        "band",
+        "slope",
+        "var"
+      ],
+      "explanation": "[COMPOSITE] | Value flat from 68.4 to 437579.0 | band +10.00x above normal max | var +10.00x above normal max | slope fired (no normal baseline)"
+    }
+  ]
+}

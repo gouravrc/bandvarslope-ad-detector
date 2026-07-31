@@ -1,0 +1,79 @@
+{
+  "file": "realAWSCloudwatch/ec2_network_in_257a54.csv",
+  "core": "KDE",
+  "seasonal": true,
+  "period_steps": 12,
+  "strength": 0.4411,
+  "detected_windows": "1/1",
+  "false_alarms": 0,
+  "total_alerts": 1,
+  "alerts": [
+    {
+      "timestamp": "2014-04-15 16:44:00",
+      "index": 1638,
+      "raw_value": 13429000.0,
+      "type": "SPIKE",
+      "severity_ratio": 1.5028,
+      "has_uncalibrated_channels": false,
+      "direction": "up",
+      "pct_change": 5156.2,
+      "duration_rows": 3,
+      "context_before": [
+        240639.0,
+        255010.0,
+        259704.0,
+        3221830.0,
+        242887.0,
+        3229560.0,
+        265801.0,
+        236981.0,
+        260054.0,
+        245909.0,
+        250921.0,
+        264959.0,
+        13429000.0,
+        6603090.0,
+        138797000.0,
+        3264610.0,
+        335110.0,
+        245126000.0,
+        63229300.0
+      ],
+      "contributing_channels": [
+        {
+          "channel": "band",
+          "score": 1.0,
+          "norm_max": 0.3996,
+          "threshold": 1.001,
+          "margin": 0.6004,
+          "margin_ratio": 1.5027915646156333,
+          "calibrated": true
+        },
+        {
+          "channel": "slope",
+          "score": 0.9208,
+          "norm_max": 0.6954,
+          "threshold": 0.6961,
+          "margin": 0.2255,
+          "margin_ratio": 0.32423637495853647,
+          "calibrated": true
+        },
+        {
+          "channel": "var",
+          "score": 1.0,
+          "norm_max": 1.0,
+          "threshold": 1.001,
+          "margin": 0.0,
+          "margin_ratio": 1.4312157833099663e-05,
+          "calibrated": true
+        }
+      ],
+      "active_channels": [
+        "band",
+        "slope",
+        "var"
+      ],
+      "explanation": "[SPIKE] | Value up from 255487.5 to 13429000.0 | band +1.50x above normal max | slope +0.32x above normal max | var +0.00x above normal max"
+    }
+  ]
+}
